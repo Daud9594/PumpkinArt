@@ -1,0 +1,46 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Gallery — Pumpkin Art</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand"><a href="index.html"><img src="assets/images/logo.png" class="logo" alt=""></a><div class="brand-text"><h1>Pumpkin Art</h1></div></div>
+  <nav class="nav"><a href="index.html">Home</a><a href="gallery.html" class="active">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</header>
+
+<main class="container">
+  <h2>Gallery</h2>
+  <div id="galleryGrid" class="grid"></div>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="close" aria-label="Close">×</button>
+    <img id="lightboxImg" alt="Artwork">
+    <div id="lightboxMeta" class="meta"></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid"><div><img src="assets/images/logo.png" class="logo small" alt=""><p>&copy; <span id="year2"></span> Pumpkin Art</p></div></div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', ()=>{
+  const grid = document.getElementById('galleryGrid');
+  fetch('gallery_index.json').then(r=>r.json()).then(items=>{
+    items.forEach(it=>{
+      const a = document.createElement('a'); a.href = it.src; a.className='item';
+      const img = document.createElement('img'); img.src = it.src; img.alt = it.title;
+      a.appendChild(img); grid.appendChild(a);
+      a.addEventListener('click', e=>{ e.preventDefault(); openLightbox(it); });
+    });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+[
+  {
+    "title": "Artwork 1",
+    "year": "2022",
+    "tags": [
+      "portraits"
+    ],
+    "src": "gallery/art1.jpg"
+  },
+  {
+    "title": "Artwork 2",
+    "year": "2023",
+    "tags": [
+      "sketches",
+      "pencil"
+    ],
+    "src": "gallery/art2.jpg"
+  },
+  {
+    "title": "Artwork 3",
+    "year": "2024",
+    "tags": [
+      "portraits"
+    ],
+    "src": "gallery/art3.jpg"
+  },
+  {
+    "title": "Artwork 4",
+    "year": "2025",
+    "tags": [
+      "sketches",
+      "pencil"
+    ],
+    "src": "gallery/art4.jpg"
+  },
+  {
+    "title": "Artwork 5",
+    "year": "2021",
+    "tags": [
+      "portraits"
+    ],
+    "src": "gallery/art5.jpg"
+  },
+  {
+    "title": "Artwork 6",
+    "year": "2022",
+    "tags": [
+      "sketches",
+      "pencil"
+    ],
+    "src": "gallery/art6.jpg"
+  }
+]

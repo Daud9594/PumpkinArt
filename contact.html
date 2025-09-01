@@ -1,0 +1,39 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Contact — Pumpkin Art</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand"><a href="index.html"><img src="assets/images/logo.png" class="logo" alt=""></a><div class="brand-text"><h1>Pumpkin Art</h1></div></div>
+  <nav class="nav"><a href="index.html">Home</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html" class="active">Contact</a></nav>
+</header>
+
+<main class="container">
+  <h2>Contact</h2>
+  <div class="contact-grid">
+    <form onsubmit="sendMail(event)" class="card">
+      <label>Name<input id="name" required></label>
+      <label>Email<input id="email" type="email" required></label>
+      <label>Message<textarea id="message" rows="6" required></textarea></label>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+    <div class="card">
+      <h4>Studio Details</h4>
+      <p>Email: <a id="mailLink" href="mailto:artist@example.com">artist@example.com</a></p>
+      <p>Instagram: <a href="#" id="instLink">[instagram]</a></p>
+      <p>Address: <span id="addr2">[address]</span></p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid"><div><img src="assets/images/logo.png" class="logo small" alt=""><p>&copy; <span id="year4"></span> Pumpkin Art</p></div></div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
